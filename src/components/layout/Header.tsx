@@ -69,6 +69,7 @@ export default function Header() {
           </div>
 
           <button
+            data-testid="mobile-menu-toggle"
             className="lg:hidden p-2 rounded-xl text-charcoal-600 hover:bg-sand-100 transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
