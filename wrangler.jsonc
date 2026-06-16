@@ -6,4 +6,7 @@
     "directory": "./dist",
     "not_found_handling": "single-page-application"
   }
+  // Custom domains (nabotswana.com, www.nabotswana.com) are attached to this
+  // worker via Cloudflare's account-level Workers Custom Domains, managed in
+  // the dashboard — not via wrangler routes.
 }
