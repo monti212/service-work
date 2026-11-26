@@ -16,6 +16,11 @@ export default function ContactPage() {
     if (honeypot) return;
     if (!message.trim()) return;
 
+    if (!supabase) {
+      setStatus('error');
+      return;
+    }
+
     setStatus('sending');
     const { error } = await supabase.from('contact_submissions').insert({
       name: name.trim() || null,
