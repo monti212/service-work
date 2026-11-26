@@ -15,6 +15,9 @@ export default function HeroSection() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24 lg:py-32">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="font-heading text-4xl sm:text-5xl md:text-6xl text-charcoal-950 mb-6 leading-tight animate-fade-in">
+            <span className="block text-base sm:text-lg md:text-xl font-sans font-semibold uppercase tracking-wider text-teal-700 mb-3">
+              Narcotics Anonymous Botswana
+            </span>
             Are you struggling with substance abuse? You don't have to do this alone.
           </h1>
 
